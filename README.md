@@ -101,6 +101,10 @@ make add behavior
 > **See also:** You can check the list of available subtemplates in the [`bobtemplates.plone` README](https://github.com/plone/bobtemplates.plone/?tab=readme-ov-file#provided-subtemplates).
 > See also the documentation of [Mockup and Patternslib](https://6.docs.plone.org/classic-ui/mockup.html) for how to build the UI toolkit for Classic UI.
 
+## Development tools
+
+This add-on was developed with the assistance of [OpenCode](https://opencode.ai) and DeepSeek Flash 4.1.
+
 ## License
 
 The project is licensed under GPLv2.
