@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: collective.contentrules.htmlmail\n"
-"POT-Creation-Date: 2026-12-23 08:51+0000\n"
+"POT-Creation-Date: 2026-12-23 09:20+0000\n"
 "PO-Revision-Date: 2026-12-23 09:00+0100\n"
 "Last-Translator: CodeSyntax <ilizarazu@codesyntax.com>\n"
 "Language-Team: Spanish\n"
@@ -51,17 +51,9 @@ msgstr "Cuerpo HTML"
 msgid "Package to configure a new Contentrules HTML mail site"
 msgstr "Paquete para configurar un nuevo sitio de correo HTML de reglas de contenido"
 
-#: collective/contentrules/htmlmail/actions/configure.zcml:34
-msgid "Send HTML email"
-msgstr "Enviar correo HTML"
-
 #: collective/contentrules/htmlmail/actions/mail.py:66
 msgid "Send HTML email to ${recipients}"
 msgstr "Enviar correo HTML a ${recipients}"
-
-#: collective/contentrules/htmlmail/actions/configure.zcml:34
-msgid "Send an HTML formatted email on the triggering object"
-msgstr "Enviar un correo con formato HTML sobre el objeto que activa la acción"
 
 #: collective/contentrules/htmlmail/actions/mail.py:50
 msgid "The HTML content of the email. String substitutions such as ${title} are applied before sending."

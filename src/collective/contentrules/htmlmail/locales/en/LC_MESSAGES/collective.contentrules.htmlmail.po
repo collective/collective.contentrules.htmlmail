@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: collective.contentrules.htmlmail\n"
-"POT-Creation-Date: 2026-12-23 08:51+0000\n"
+"POT-Creation-Date: 2026-12-23 09:20+0000\n"
 "PO-Revision-Date: 2026-12-23 09:00+0100\n"
 "Last-Translator: CodeSyntax <ilizarazu@codesyntax.com>\n"
 "Language-Team: English\n"
@@ -51,16 +51,8 @@ msgstr ""
 msgid "Package to configure a new Contentrules HTML mail site"
 msgstr ""
 
-#: collective/contentrules/htmlmail/actions/configure.zcml:34
-msgid "Send HTML email"
-msgstr ""
-
 #: collective/contentrules/htmlmail/actions/mail.py:66
 msgid "Send HTML email to ${recipients}"
-msgstr ""
-
-#: collective/contentrules/htmlmail/actions/configure.zcml:34
-msgid "Send an HTML formatted email on the triggering object"
 msgstr ""
 
 #: collective/contentrules/htmlmail/actions/mail.py:50
