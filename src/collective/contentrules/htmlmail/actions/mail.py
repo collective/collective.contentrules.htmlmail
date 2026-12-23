@@ -3,6 +3,7 @@
 from Acquisition import aq_inner
 from collective.contentrules.htmlmail import _
 from collective.contentrules.htmlmail import logger
+from collective.contentrules.htmlmail.widgets import SimpleHTMLFieldWidget
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from email.utils import formataddr
@@ -13,6 +14,7 @@ from plone.app.contentrules.actions import ActionEditForm
 from plone.app.contentrules.actions.mail import IMailAction
 from plone.app.contentrules.actions.mail import MailAction
 from plone.app.contentrules.browser.formhelper import ContentRuleFormWrapper
+from plone.autoform import directives
 from plone.base.interfaces.controlpanel import IMailSchema
 from plone.contentrules.rule.interfaces import IExecutable
 from plone.contentrules.rule.interfaces import IRuleElementData
@@ -40,6 +42,8 @@ class IHTMLMailAction(IMailAction):
     The action reuses the fields of the core mail action. Only the message
     field is redefined to make it clear that its content is sent as HTML.
     """
+
+    directives.widget("message", SimpleHTMLFieldWidget)
 
     message = schema.Text(
         title=_("HTML body"),

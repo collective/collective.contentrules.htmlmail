@@ -109,6 +109,29 @@ class TestActionRegistration:
         editview = getMultiAdapter((action, portal.REQUEST), name="edit")
         assert isinstance(editview.form_instance, HTMLMailEditForm)
 
+    def test_add_form_uses_simple_tinymce_widget(self, portal):
+        storage = getUtility(IRuleStorage)
+        storage["test-rule"] = Rule()
+        rule = portal.restrictedTraverse("++rule++test-rule")
+        adding = getMultiAdapter((rule, portal.REQUEST), name="+action")
+        addview = getMultiAdapter((adding, portal.REQUEST), name=ACTION_NAME)
+        form = addview.form_instance
+        form.update()
+
+        widget = form.widgets["message"]
+
+        assert widget.pattern == "tinymce"
+        options = widget.get_pattern_options()
+        assert (
+            options["tiny"]["toolbar"]
+            == "bold italic | bullist numlist | removeformat | unlink plonelink"
+        )
+        assert "lists" in options["tiny"]["plugins"]
+        assert "plonelink" in options["tiny"]["plugins"]
+        rendered = widget.render()
+        assert "pat-tinymce" in rendered
+        assert "data-pat-tinymce" in rendered
+
 
 class TestActionExecutor:
     def test_sends_multipart_alternative_to_each_recipient(

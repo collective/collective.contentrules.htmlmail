@@ -25,6 +25,7 @@ A new addon for Plone
 
 - Adds a **Send HTML email** action to content rules (site-wide rules and folder rules).
 - Sends a `multipart/alternative` message: the HTML body plus an automatically generated plain text alternative.
+- Provides a simple TinyMCE editor with a reduced toolbar for the HTML body.
 - Supports `${...}` substitutions in the subject, source, recipients and HTML body, with a substitution reference table in the action form.
 - Sends one message per recipient and can exclude the user who triggered the rule.
 - Falls back to the portal "from" address when no source is configured.
@@ -35,9 +36,9 @@ A new addon for Plone
 1. Install the `collective.contentrules.htmlmail:default` profile on your Plone site.
 2. Open the content rules of the site or of a folder.
 3. Add a rule, then add the **Send HTML email** action.
-4. Fill in the subject, source, recipients and HTML body. Use inline CSS and `${...}` substitutions where needed.
+4. Fill in the subject, source, recipients and HTML body. Use the simple editor for basic formatting, inline CSS and `${...}` substitutions where needed.
 
-The HTML body is sent exactly as authored; it is not run through the web editor or sanitized. Only users with the `ManageContentRules` permission can configure the action.
+The HTML body is sent as stored; it is not sanitized before sending. Only users with the `ManageContentRules` permission can configure the action.
 
 ## Installation 🧰
 
