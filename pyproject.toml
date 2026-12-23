@@ -1,9 +1,138 @@
-# Generated from:
-# https://github.com/plone/meta/tree/main/config/default
-# See the inline comments on how to expand/tweak this configuration file
+[project]
+name = "collective.contentrules.htmlmail"
+dynamic = ["version", "readme"]
+description = "An add-on for Plone"
+license = "GPL-2.0-only"
+requires-python = ">=3.10"
+authors = [
+    { name = "CodeSyntax", email = "ilizarazu@codesyntax.com" },
+]
+keywords = [
+    "CMS",
+    "Plone",
+    "Python",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Web Environment",
+    "Framework :: Plone",
+    "Framework :: Plone :: 6.0",
+    "Framework :: Plone :: 6.1",
+    "Framework :: Plone :: 6.2",
+    "Framework :: Plone :: Addon",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+    "Products.CMFPlone",
+    "plone.api",
+    "plone.app.contentrules",
+    "plone.app.z3cform",
+    "plone.autoform",
+    "plone.stringinterp",
+]
+
+[project.optional-dependencies]
+test = [
+    "horse-with-no-namespace",
+    "plone.app.testing",
+    "plone.classicui",
+    "plone.restapi[test]",
+    "pytest",
+    "pytest-cov",
+    "pytest-plone>=1.0.0a2",
+]
+release = [
+    "zest.releaser[recommended]",
+    "zestreleaser.towncrier",
+    "zest.pocompile",
+]
+
+[project.urls]
+Homepage = "https://github.com/collective/collective.contentrules.htmlmail"
+PyPI = "https://pypi.org/project/collective.contentrules.htmlmail"
+Source = "https://github.com/collective/collective.contentrules.htmlmail"
+Tracker = "https://github.com/collective/collective.contentrules.htmlmail/issues"
+
+
+[project.entry-points."z3c.autoinclude.plugin"]
+target = "plone"
+
+[tool.uv]
+managed = true
+
+[tool.hatch.version]
+path = "src/collective/contentrules/htmlmail/__init__.py"
+
 [build-system]
-requires = ["setuptools>=68.2"]
-build-backend = "setuptools.build_meta"
+requires = ["hatchling", "hatch-fancy-pypi-readme"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+strict-naming = true
+
+[tool.hatch.build.targets.sdist]
+exclude = [
+  "/.github",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/collective"]
+
+[tool.hatch.metadata.hooks.fancy-pypi-readme]
+content-type = "text/markdown"
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.fragments]]
+path = "README.md"
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.fragments]]
+text = "\n\n---\n\n"
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.fragments]]
+path = "CHANGELOG.md"
+
+[tool.towncrier]
+directory = "news/"
+filename = "CHANGELOG.md"
+start_string = "<!-- towncrier release notes start -->\n"
+title_format = "## {version} ({project_date})"
+template = "news/.changelog_template.jinja"
+issue_format = "[#{issue}](https://github.com/collective/collective.contentrules.htmlmail/issues/{issue})"
+underlines = ["", "", ""]
+
+[[tool.towncrier.type]]
+directory = "breaking"
+name = "Breaking"
+showcontent = true
+
+[[tool.towncrier.type]]
+directory = "feature"
+name = "Feature"
+showcontent = true
+
+[[tool.towncrier.type]]
+directory = "bugfix"
+name = "Bugfix"
+showcontent = true
+
+[[tool.towncrier.type]]
+directory = "internal"
+name = "Internal"
+showcontent = true
+
+[[tool.towncrier.type]]
+directory = "documentation"
+name = "Documentation"
+showcontent = true
+
+[[tool.towncrier.type]]
+directory = "tests"
+name = "Tests"
+showcontent = true
 
 [tool.ruff]
 target-version = "py310"
@@ -27,8 +156,7 @@ lint.select = [
     # mccabe
     "C90",
     # pycodestyle
-    "E",
-    "W",
+    "E", "W",
     # pyflakes
     "F",
     # pygrep-hooks
@@ -65,4 +193,9 @@ testpaths = ["tests"]
 source_pkgs = ["collective.contentrules.htmlmail", "tests"]
 branch = true
 parallel = true
-omit = ["src/collective/contentrules/htmlmail/locales/*.py"]
+omit = [
+  "src/collective/contentrules/htmlmail/locales/*.py",
+]
+
+[tool.zest-releaser]
+python-file-with-version = "src/collective/contentrules/htmlmail/__init__.py"

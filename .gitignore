@@ -1,6 +1,5 @@
 # python related
 *.egg-info
-*.mo
 *.pyc
 *.pyo
 

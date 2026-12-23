@@ -1,0 +1,14 @@
+{
+    "title": "collective.contentrules.htmlmail",
+    "description": "An add-on for Plone",
+    "author": "CodeSyntax",
+    "email": "ilizarazu@codesyntax.com",
+    "github_organization": "collective",
+    "use_prerelease_versions": "No",
+    "plone_version": "6.2.3",
+    "python_package_name": "collective.contentrules.htmlmail",
+    "feature_headless": false,
+    "initialize_ci": true,
+    "initialize_documentation": false,
+    "__template__": "backend_addon"
+}
