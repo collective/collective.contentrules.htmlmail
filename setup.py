@@ -6,7 +6,7 @@ from setuptools import setup
 
 long_description = "\n\n".join(
     (Path(__file__).parent / filename).read_text(encoding="utf-8")
-    for filename in ("README.rst", "CONTRIBUTORS.rst", "CHANGES.rst")
+    for filename in ("README.md", "CONTRIBUTORS.rst", "CHANGES.rst")
 )
 
 
@@ -15,6 +15,7 @@ setup(
     version="1.0a1",
     description="An add-on for Plone",
     long_description=long_description,
+    long_description_content_type="text/markdown",
     # Get more from https://pypi.python.org/pypi?%3Aaction=list_classifiers
     classifiers=[
         "Environment :: Web Environment",
