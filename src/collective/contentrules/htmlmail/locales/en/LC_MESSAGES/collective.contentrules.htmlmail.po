@@ -1,28 +1,29 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-10-20 08:06+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI +ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"Project-Id-Version: collective.contentrules.htmlmail\n"
+"POT-Creation-Date: 2026-12-23 08:51+0000\n"
+"PO-Revision-Date: 2026-12-23 09:00+0100\n"
+"Last-Translator: CodeSyntax <ilizarazu@codesyntax.com>\n"
+"Language-Team: English\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Language-Code: en\n"
 "Language-Name: English\n"
 "Preferred-Encodings: utf-8 latin1\n"
 "Domain: collective.contentrules.htmlmail\n"
+"Language: en\n"
 
-#: collective/contentrules/htmlmail/actions/mail.py:215
+#: collective/contentrules/htmlmail/actions/mail.py:221
 msgid "Add HTML mail action"
 msgstr ""
 
-#: collective/contentrules/htmlmail/actions/mail.py:216
+#: collective/contentrules/htmlmail/actions/mail.py:222
 msgid "An HTML mail action sends an HTML formatted email to the configured recipients."
 msgstr ""
 
-#: collective/contentrules/htmlmail/actions/mail.py:220
+#: collective/contentrules/htmlmail/actions/mail.py:226
 msgid "Configure element"
 msgstr ""
 
@@ -34,15 +35,15 @@ msgstr ""
 msgid "Contentrules HTML mail: Uninstall"
 msgstr ""
 
-#: collective/contentrules/htmlmail/actions/mail.py:236
+#: collective/contentrules/htmlmail/actions/mail.py:242
 msgid "Edit HTML mail action"
 msgstr ""
 
-#: collective/contentrules/htmlmail/actions/mail.py:135
+#: collective/contentrules/htmlmail/actions/mail.py:139
 msgid "Error sending HTML email from content rule. You must provide a source address for mail actions or enter an email in the portal properties."
 msgstr ""
 
-#: collective/contentrules/htmlmail/actions/mail.py:45
+#: collective/contentrules/htmlmail/actions/mail.py:49
 msgid "HTML body"
 msgstr ""
 
@@ -54,7 +55,7 @@ msgstr ""
 msgid "Send HTML email"
 msgstr ""
 
-#: collective/contentrules/htmlmail/actions/mail.py:62
+#: collective/contentrules/htmlmail/actions/mail.py:66
 msgid "Send HTML email to ${recipients}"
 msgstr ""
 
@@ -62,7 +63,7 @@ msgstr ""
 msgid "Send an HTML formatted email on the triggering object"
 msgstr ""
 
-#: collective/contentrules/htmlmail/actions/mail.py:46
+#: collective/contentrules/htmlmail/actions/mail.py:50
 msgid "The HTML content of the email. String substitutions such as ${title} are applied before sending."
 msgstr ""
 
