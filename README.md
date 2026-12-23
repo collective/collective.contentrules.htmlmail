@@ -116,6 +116,10 @@ You can check the list of available subtemplates in the [`bobtemplates.plone` `R
 See also the documentation of [Mockup and Patternslib](https://6.docs.plone.org/classic-ui/mockup.html) for how to build the UI toolkit for Classic UI.
 ```
 
+## AI usage disclaimer ⚠️
+
+This add-on was written with assistance from [OpenCode](https://opencode.ai/) and [DeepSeek Flash](https://www.deepseek.com/). Review and test the code in your own environment before using it in production.
+
 ## License
 
 The project is licensed under GPLv2.
