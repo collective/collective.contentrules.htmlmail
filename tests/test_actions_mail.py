@@ -124,8 +124,9 @@ class TestActionRegistration:
         options = widget.get_pattern_options()
         assert (
             options["tiny"]["toolbar"]
-            == "bold italic | bullist numlist | removeformat | unlink plonelink"
+            == "bold italic | bullist numlist | removeformat | unlink plonelink | code"
         )
+        assert "code" in options["tiny"]["plugins"]
         assert "lists" in options["tiny"]["plugins"]
         assert "plonelink" in options["tiny"]["plugins"]
         rendered = widget.render()

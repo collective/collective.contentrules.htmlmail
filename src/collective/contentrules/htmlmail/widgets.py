@@ -13,8 +13,8 @@ TINYMCE_OPTIONS = {
     "theme": "silver",
     "height": 200,
     "menubar": "",
-    "plugins": ["lists", "plonelink"],
-    "toolbar": "bold italic | bullist numlist | removeformat | unlink plonelink",
+    "plugins": ["code", "lists", "plonelink"],
+    "toolbar": "bold italic | bullist numlist | removeformat | unlink plonelink | code",
 }
 
 
