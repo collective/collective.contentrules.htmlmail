@@ -1,0 +1,36 @@
+<configure
+    xmlns="http://namespaces.zope.org/zope"
+    xmlns:browser="http://namespaces.zope.org/browser"
+    xmlns:plone="http://namespaces.plone.org/plone"
+    i18n_domain="collective.contentrules.htmlmail"
+    >
+
+  <adapter factory=".mail.HTMLMailActionExecutor" />
+
+  <browser:page
+      name="collective.contentrules.htmlmail.actions.Mail"
+      for="plone.app.contentrules.browser.interfaces.IRuleActionAdding"
+      class=".mail.HTMLMailAddFormView"
+      permission="plone.app.contentrules.ManageContentRules"
+      />
+
+  <browser:page
+      name="edit"
+      for=".mail.IHTMLMailAction"
+      class=".mail.HTMLMailEditFormView"
+      permission="plone.app.contentrules.ManageContentRules"
+      />
+
+  <plone:ruleAction
+      name="collective.contentrules.htmlmail.actions.Mail"
+      title="Send HTML email"
+      description="Send an HTML formatted email on the triggering object"
+      for="*"
+      event="*"
+      schema=".mail.IHTMLMailAction"
+      factory=".mail.HTMLMailAction"
+      addview="collective.contentrules.htmlmail.actions.Mail"
+      editview="edit"
+      />
+
+</configure>

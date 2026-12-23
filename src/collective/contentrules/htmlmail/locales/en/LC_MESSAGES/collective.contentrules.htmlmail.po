@@ -1,0 +1,76 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2026-10-20 08:06+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI +ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0\n"
+"Language-Code: en\n"
+"Language-Name: English\n"
+"Preferred-Encodings: utf-8 latin1\n"
+"Domain: collective.contentrules.htmlmail\n"
+
+#: collective/contentrules/htmlmail/actions/mail.py:215
+msgid "Add HTML mail action"
+msgstr ""
+
+#: collective/contentrules/htmlmail/actions/mail.py:216
+msgid "An HTML mail action sends an HTML formatted email to the configured recipients."
+msgstr ""
+
+#: collective/contentrules/htmlmail/actions/mail.py:220
+msgid "Configure element"
+msgstr ""
+
+#: collective/contentrules/htmlmail/profiles.zcml:13
+msgid "Contentrules HTML mail: Install"
+msgstr ""
+
+#: collective/contentrules/htmlmail/profiles.zcml:21
+msgid "Contentrules HTML mail: Uninstall"
+msgstr ""
+
+#: collective/contentrules/htmlmail/actions/mail.py:236
+msgid "Edit HTML mail action"
+msgstr ""
+
+#: collective/contentrules/htmlmail/actions/mail.py:135
+msgid "Error sending HTML email from content rule. You must provide a source address for mail actions or enter an email in the portal properties."
+msgstr ""
+
+#: collective/contentrules/htmlmail/actions/mail.py:45
+msgid "HTML body"
+msgstr ""
+
+#: collective/contentrules/htmlmail/profiles.zcml:13
+msgid "Package to configure a new Contentrules HTML mail site"
+msgstr ""
+
+#: collective/contentrules/htmlmail/actions/configure.zcml:34
+msgid "Send HTML email"
+msgstr ""
+
+#: collective/contentrules/htmlmail/actions/mail.py:62
+msgid "Send HTML email to ${recipients}"
+msgstr ""
+
+#: collective/contentrules/htmlmail/actions/configure.zcml:34
+msgid "Send an HTML formatted email on the triggering object"
+msgstr ""
+
+#: collective/contentrules/htmlmail/actions/mail.py:46
+msgid "The HTML content of the email. String substitutions such as ${title} are applied before sending."
+msgstr ""
+
+#: collective/contentrules/htmlmail/profiles.zcml:21
+msgid "Uninstall Contentrules HTML mail setup."
+msgstr ""
+
+#. Default: "The body is sent as HTML. Use inline CSS; \"$&#123;...&#125;\" substitutions are applied before sending."
+#: collective/contentrules/htmlmail/actions/templates/mail.pt:2
+msgid "help_html_mail_body"
+msgstr ""

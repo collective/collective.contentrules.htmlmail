@@ -1,0 +1,32 @@
+<configure
+    xmlns="http://namespaces.zope.org/zope"
+    xmlns:genericsetup="http://namespaces.zope.org/genericsetup"
+    i18n_domain="collective.contentrules.htmlmail"
+    >
+
+  <genericsetup:registerProfile
+      name="default"
+      title="Contentrules HTML mail: Install"
+      description="Package to configure a new Contentrules HTML mail site"
+      provides="Products.GenericSetup.interfaces.EXTENSION"
+      directory="profiles/default"
+      />
+
+  <genericsetup:registerProfile
+      name="uninstall"
+      title="Contentrules HTML mail: Uninstall"
+      description="Uninstall Contentrules HTML mail setup."
+      provides="Products.GenericSetup.interfaces.EXTENSION"
+      directory="profiles/uninstall"
+      />
+
+  <!-- Hide Uninstall Profile-->
+  <utility
+      factory=".setuphandlers.HiddenProfiles"
+      name="collective.contentrules.htmlmail"
+      />
+
+
+  <include package=".upgrades" />
+
+</configure>
